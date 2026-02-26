@@ -1,0 +1,1 @@
+This project performs a Monte Carlo simulation to estimate the future value of an equity portfolio using historical stock data. It fetches real market prices from Yahoo Finance, computes returns and covariance, simulates correlated asset paths, and estimates portfolio risk using Value at Risk (VaR) and Conditional Value at Risk (CVaR). NOTE that this is used at own risk
